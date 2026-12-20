@@ -2,7 +2,7 @@
 // Use of this source code is governed under the Apache License, Version 2.0
 // that can be found in the LICENSE file.
 
-// Package loghttp exposes a http.Handler that logs requests via log.Printf().
+// Package loghttp exposes a [http.Handler] that logs requests via [log.Printf]().
 package loghttp
 
 import (
@@ -13,7 +13,7 @@ import (
 	"time"
 )
 
-// Handler wraps a http.Handler and logs the request and response.
+// Handler wraps a [http.Handler] and logs the request and response.
 //
 // It handles Hijack() for websocket support.
 type Handler struct {
@@ -22,7 +22,7 @@ type Handler struct {
 	_ struct{}
 }
 
-// ServeHTTP implements http.Handler.
+// ServeHTTP implements [http.Handler].
 //
 // It logs the handler's HTTP status code and the response size.
 func (h *Handler) ServeHTTP(w http.ResponseWriter, r *http.Request) {
