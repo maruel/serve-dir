@@ -2,6 +2,8 @@
 // Use of this source code is governed under the Apache License, Version 2.0
 // that can be found in the LICENSE file.
 
+// HTTP request logging middleware: status, size, duration, hijacked connections
+
 // Package loghttp exposes a [http.Handler] that logs requests via [log.Printf]().
 package loghttp
 
